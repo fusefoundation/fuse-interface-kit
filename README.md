@@ -4,6 +4,16 @@ Build an independent website that connects to FUSE on the Internet Computer. You
 
 [Official FUSE website](https://fuseprotocol.org/) · [Developer Docs](https://fuse-foundation.gitbook.io/fuse-foundation-docs/) · [Live Round Reader](https://rounds.fuseprotocol.org/)
 
+## Choose how to work with FUSE
+
+| Goal | Start here |
+| --- | --- |
+| Share a personal **referral link** | Create it in the [partner dashboard](https://int.fuseprotocol.org/site). No website or bond is required. |
+| Add a **partner widget** to an existing website | Follow the [partner widget guide](https://fuse-foundation.gitbook.io/fuse-foundation-docs/how-to-earn-with-fuse#set-up-a-partner-widget). It requires domain verification and server-side signing, but no bond. |
+| Build an **independent interface** | Use this kit for the API, wallet examples, and tests. Start with the [operator quick start](docs/QUICKSTART.md). |
+
+A regular FUSE link and the [public results widget](https://rounds.fuseprotocol.org/embed) are for sharing or displaying results. Neither earns a share. The results iframe is not the partner widget, and this kit does not include a partner widget signing server.
+
 ## Try the browser demo
 
 [**Open Round Reader**](https://rounds.fuseprotocol.org/) to see the latest published round and browse the archive. This independent example uses only public FUSE queries. It does not require a wallet, registration, or payments. The `(?)` disclosures show the exact calls behind the interface.

@@ -51,7 +51,7 @@ After the bond and HTTPS checks are confirmed, activate the site and verify it i
 | `ledger` | The ledger for that same network. |
 | `network` | `ic` for mainnet. Use a separate test profile. |
 
-These configuration values are public. A link to the [official participant account](https://app.fuseprotocol.org/account) can help users view funds and withdrawals, but deposits initiated in the official form are attributed to the default interface.
+These configuration values are public. An ordinary link to the [official participant account](https://app.fuseprotocol.org/account) helps users view funds and withdrawals, but it does not carry your interface’s attribution. If you want attribution from a link rather than from your own integration, generate a personal referral link in the [partner dashboard](https://int.fuseprotocol.org/site). It is a separate format with its own attribution. The [partner widget](https://fuse-foundation.gitbook.io/fuse-foundation-docs/how-to-earn-with-fuse#set-up-a-partner-widget) is also separate from the public results-only embed.
 
 ## 6. Check the configuration from code
 
